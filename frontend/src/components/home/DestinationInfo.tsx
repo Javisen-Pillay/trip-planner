@@ -1,6 +1,5 @@
 import {
   MapPin,
-  CloudSun,
   ArrowUpRight,
 } from 'lucide-react'
 
@@ -14,7 +13,6 @@ export default function DestinationInfo({ data }: Props) {
   const {
     location,
     destination_info,
-    weather,
   } = data
 
   return (
@@ -65,66 +63,6 @@ export default function DestinationInfo({ data }: Props) {
           <p className="mt-4 text-xs text-zinc-600">
             Location data from Open-Meteo / GeoNames.
           </p>
-        </div>
-      )}
-
-      {weather && (
-        <div className="rounded-lg border border-zinc-200 bg-white p-6">
-          <div className="mb-4 flex items-center gap-2">
-            <CloudSun
-              size={19}
-              className="text-violet-700"
-            />
-
-            <h3 className="font-semibold text-zinc-900">
-              Weather forecast
-            </h3>
-          </div>
-
-          {weather.available ? (
-            <div className="grid gap-3 sm:grid-cols-3">
-              {weather.forecast?.map((day) => (
-                <div
-                  key={day.date}
-                  className="rounded-md border border-zinc-200 bg-zinc-50 p-4"
-                >
-                  <p className="text-xs text-zinc-600">
-                    {day.date}
-                  </p>
-
-                  <p className="mt-2 text-2xl font-semibold text-zinc-900">
-                    {day.max_temperature ?? '—'}°C
-                  </p>
-
-                  <p className="mt-1 text-sm text-zinc-600">
-                    Low: {day.min_temperature ?? '—'}°C
-                  </p>
-
-                  <p className="mt-3 text-sm text-zinc-700">
-                    {day.conditions}
-                  </p>
-
-                  <p className="mt-1 text-xs text-zinc-600">
-                    Rain: {day.rain_probability ?? '—'}%
-                  </p>
-                </div>
-              ))}
-            </div>
-          ) : (
-            <p className="text-sm text-zinc-600">
-              {weather.message}
-            </p>
-          )}
-
-          <a
-            href="https://open-meteo.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-4 inline-flex items-center gap-1 text-xs text-violet-700"
-          >
-            Weather data by Open-Meteo
-            <ArrowUpRight size={13} />
-          </a>
         </div>
       )}
 
