@@ -1,5 +1,8 @@
 # TripPlanner — AI Travel Planner
 
+**Live Demo:** [Try TripPlanner](https://trip-planner-aoj.pages.dev)
+
+
 ## About
 
 I built TripPlanner because I wanted an easier way to organize my next vacation without spending hours researching activities, destinations and travel costs.
