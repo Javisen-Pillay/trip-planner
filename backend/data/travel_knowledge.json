@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "destination": "paris",
+    "category": "culture",
+    "title": "Museums in Paris",
+    "content": "Paris offers cultural attractions including the Louvre, Musee d'Orsay and Musee de l'Orangerie. Group museums by neighborhood to reduce travel time. Check official opening hours and ticket requirements before visiting.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 2,
+    "destination": "paris",
+    "category": "history",
+    "title": "Historic Paris",
+    "content": "Explore historic areas such as Ile de la Cite, the Latin Quarter and Le Marais. Walking itineraries can combine historic architecture, public squares and cultural landmarks.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 3,
+    "destination": "paris",
+    "category": "transportation",
+    "title": "Getting around Paris",
+    "content": "Paris has an extensive public transportation network including metro, buses and suburban trains. Group nearby attractions together and verify current fares with the official transport provider.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 4,
+    "destination": "paris",
+    "category": "food",
+    "title": "Food experiences in Paris",
+    "content": "Explore bakeries, cafes, food markets and neighborhood restaurants. Consider picnic lunches and local bakeries when planning affordable food experiences.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 5,
+    "destination": "tokyo",
+    "category": "culture",
+    "title": "Traditional Tokyo",
+    "content": "Asakusa, Senso-ji and Ueno offer opportunities to explore Japanese history and culture. Organize nearby attractions into the same day to minimize transportation time.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 6,
+    "destination": "tokyo",
+    "category": "transportation",
+    "title": "Tokyo transportation",
+    "content": "Tokyo has extensive railway and subway networks. Plan routes around major stations and check current fares and operating schedules using official transportation information.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 7,
+    "destination": "london",
+    "category": "culture",
+    "title": "Museums in London",
+    "content": "London has cultural institutions including the British Museum, National Gallery and Natural History Museum. Check admission policies, temporary exhibitions and reservation requirements.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 8,
+    "destination": "london",
+    "category": "history",
+    "title": "Historic London",
+    "content": "Westminster, the Tower of London and historic areas near the River Thames provide opportunities to explore British history and architecture.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 9,
+    "destination": "rome",
+    "category": "history",
+    "title": "Ancient Rome",
+    "content": "Rome offers historical attractions including the Colosseum, Roman Forum and Pantheon. Group nearby archaeological attractions and check official admission and reservation policies.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 10,
+    "destination": "rome",
+    "category": "food",
+    "title": "Food experiences in Rome",
+    "content": "Explore traditional Roman cuisine, neighborhood restaurants, bakeries and local markets. Allow time for meals between historical and cultural attractions.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 11,
+    "destination": "general",
+    "category": "budget",
+    "title": "Travel budget planning",
+    "content": "Divide the total travel budget into accommodation, round-trip transportation, local transportation, food and activities. Include a contingency allowance and treat estimated prices as unverified until checked.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 12,
+    "destination": "general",
+    "category": "planning",
+    "title": "Efficient itinerary planning",
+    "content": "Group geographically close attractions together. Allow sufficient time for meals, transportation, rest and unexpected delays. Avoid scheduling too many activities in one day.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 13,
+    "destination": "general",
+    "category": "weather",
+    "title": "Weather-aware travel planning",
+    "content": "Include indoor alternatives when weather conditions are uncertain. Use available weather forecasts for short-term trips and avoid presenting long-term weather predictions as verified forecasts.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 14,
+    "destination": "general",
+    "category": "preparation",
+    "title": "International travel preparation",
+    "content": "Check official entry requirements, passport validity, travel insurance and transportation arrangements before international travel. Requirements vary by nationality and destination.",
+    "source": "TripPlanner knowledge base"
+  },
+  {
+    "id": 15,
+    "destination": "general",
+    "category": "transportation",
+    "title": "Airport transportation",
+    "content": "Compare available public transportation and airport transfer options. Include airport travel time and estimated transportation expenses in the overall itinerary.",
+    "source": "TripPlanner knowledge base"
+  }
+]

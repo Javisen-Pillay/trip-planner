@@ -37,3 +37,6 @@ checkpoints/
 
 # Generated AI evaluation reports
 backend/evaluation/results.json
+# Test reports
+coverage.xml
+coverage/

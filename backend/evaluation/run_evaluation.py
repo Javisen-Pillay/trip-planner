@@ -81,7 +81,7 @@ def evaluate_scenario(scenario):
             print(f"Score: {metric.score}")
             print(f"Reason: {metric.reason}")
 
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001
             metric_results.append(
                 {
                     "metric": metric.name,
@@ -123,7 +123,7 @@ def main():
         try:
             results.append(evaluate_scenario(scenario))
 
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001
             results.append(
                 {
                     "scenario": scenario["name"],
